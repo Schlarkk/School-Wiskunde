@@ -1,0 +1,57 @@
+{
+    "version": 1,
+    "name": "map1",
+    "maps": [
+        {
+            "name": "1",
+            "id": "94513cc1-332c-4044-81d2-7f08c423f682",
+            "actions": [
+                {
+                    "name": "position",
+                    "type": "Value",
+                    "id": "f3e97ff9-7c9f-4223-982a-adf5190b285a",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
+                    "name": "press",
+                    "type": "Button",
+                    "id": "556a837a-d4ad-4a2b-9f40-5f8f0b041614",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "026d2e8d-9f11-4a2d-88f7-2893ec06f6c2",
+                    "path": "<Pointer>/press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "press",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f33f17cc-2217-480f-85be-73efd974b2d5",
+                    "path": "<Pointer>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "position",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
